@@ -10,3 +10,4 @@ section { background:var(--card); border-radius:12px; padding:4px 20px 16px; mar
 p, li { color:var(--fg); } .dim { color:var(--dim); font-size:14px; }
 a { color:var(--acc); }
 nav { display:flex; gap:16px; margin:16px 0 0; font-size:14px; }
+h3 { font-size:16px; margin:22px 0 4px; }
